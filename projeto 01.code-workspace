@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../projeto 01"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Aula-1203"
+	}
+}
